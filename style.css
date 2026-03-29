@@ -1,0 +1,116 @@
+body {
+margin: 0;
+font-family: Arial;
+background: #051b10b4;
+color: white;
+}
+
+
+.menu {
+display: flex;
+justify-content: space-between;
+padding: 10px 20px;
+}
+#inicio {
+
+background-image: url('./imagenes/reciclaje-joven-ayuda.webp');
+background-size: cover;
+background-position: center;
+height: 352px;
+
+
+}
+h2 {
+    display: inline-flex;
+    font-size: 29px;
+}
+p {
+    font-size: 20px;
+}
+
+.menu ul {
+display: flex;
+list-style: none;
+gap: 10px;
+}
+
+.menu a {
+color: white;
+text-decoration: none;
+}
+
+
+.caja {
+padding: 40px;
+text-align: center;
+}
+
+.contenedor {
+display: flex;
+justify-content: center;
+gap: 95px;
+flex-wrap: wrap;
+}
+.frase {
+ background: #42464e; 
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    text-align: center;
+    flex: 1 1 100%; 
+    margin: 10px 0;
+}
+
+#galeria {
+background: #435a45;
+}
+.item-1 {
+  background-color: rgb(5, 46, 22);
+padding: 15px;
+width: 200px;
+}
+.item-2 {
+  background-color: rgb(5, 46, 22);
+    padding: 15px;
+width: 200px;
+}
+.item-3 {
+    background-color: rgb(5, 46, 22);
+padding: 15px;
+width: 200px;
+}
+.item-4 {
+    background-color: rgba(5, 46, 22, 0.514);
+    padding: 15px;
+}
+.contenedor img {
+width: 400px;
+border-radius: 10px;
+}
+
+.form {
+display: flex;
+flex-direction: column;
+width: 250px;
+margin: auto;
+}
+
+.form input {
+margin: 5px 0;
+padding: 8px;
+}
+
+button {
+padding: 8px;
+background: green;
+color: white;
+border: none;
+}
+
+.footer {
+text-align: center;
+padding: 10px;
+background: #1e293b;
+}
+
